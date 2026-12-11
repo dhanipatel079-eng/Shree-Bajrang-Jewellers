@@ -1,0 +1,6 @@
+{
+  "name": "Shree Bajrang Jewellers",
+  "description": "Visit Shree Bajrang Jewellers in Dharavi, Mumbai. Explore our 3D gold jewellery showcase, store services, ratings, and directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
